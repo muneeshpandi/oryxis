@@ -487,7 +487,6 @@ impl HotkeyAction {
                 | TerminalCopyLastCommand
                 | TerminalClearScrollback
                 | LockVault
-                | ShowVaultSwitcher
                 | NextVault
                 | PreviousVault
         )

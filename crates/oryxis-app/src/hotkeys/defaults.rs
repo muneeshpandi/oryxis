@@ -505,6 +505,11 @@ pub fn default_bindings() -> HotkeyMap {
     // control-sequence gate (plain Ctrl+F is readline forward-char /
     // the app's FocusViewSearch elsewhere).
     put(&mut m, ToggleTabFiles, primary_ctrl, true, false, primary_logo, Char('f'));
+    // Ctrl+Shift+A (Cmd+Shift+A on macOS): open the vault switcher's menu
+    // (the Home tab's chevron). Shift lifts it out of the terminal
+    // control-sequence gate. V would read better but is Ctrl+Shift+V
+    // paste off macOS.
+    put(&mut m, ShowVaultSwitcher, primary_ctrl, true, false, primary_logo, Char('a'));
     // Ctrl+Shift+U (Cmd+Shift+U on macOS): arm / disarm broadcast input
     // across the tab's panes. Shift lifts it out of the terminal
     // control-sequence gate (plain Ctrl+U is readline kill-line).
