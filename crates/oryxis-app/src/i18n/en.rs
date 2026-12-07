@@ -2577,6 +2577,7 @@ pub(super) fn lookup(key: &str) -> &'static str {
         "pf_on" => "ON",
         "pf_off" => "OFF",
         "pf_starting" => "...",
+        "pf_proxy_output_title" => "{host}: The proxy says",
         "pf_retrying" => "Retrying…",
         "pf_err_required" => "Fill in all required fields",
         "pf_err_host" => "Pick a valid host",

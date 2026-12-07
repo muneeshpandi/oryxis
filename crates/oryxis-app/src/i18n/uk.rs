@@ -2443,6 +2443,7 @@ pub(super) fn lookup(key: &str) -> Option<&'static str> {
         "pf_on" => "ON",
         "pf_off" => "OFF",
         "pf_starting" => "...",
+        "pf_proxy_output_title" => "{host}: Повідомлення проксі",
         "pf_retrying" => "Повтор…",
         "pf_err_required" => "Заповніть усі обов'язкові поля",
         "pf_err_host" => "Виберіть дійсний хост",
