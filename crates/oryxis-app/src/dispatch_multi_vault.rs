@@ -418,6 +418,11 @@ impl Oryxis {
     /// and under the tab bar's leading edge when none is drawn (the
     /// switcher hidden with a single vault).
     pub(crate) fn open_vault_switcher_from_keyboard(&mut self) -> Task<Message> {
+        // The chord is a toggle: pressed while the menu is up, it closes it.
+        if self.overlay.as_ref().is_some_and(|o| matches!(o.content, OverlayContent::VaultSwitcher)) {
+            self.overlay = None;
+            return Task::none();
+        }
         let drawn = |cell: &crate::widgets::BoundsCell| cell.get().width > 0.0;
         let place = if self.vault_switcher_in_tabs() {
             VaultChipPlace::Tabs
