@@ -114,7 +114,7 @@ fn hotkey_category(action: HotkeyAction) -> PaletteCategory {
         }
         OpenSettings => PaletteCategory::Settings,
         ToggleFullscreen | ShowCommandPalette | SwitchToTabSlot | CycleTabs
-        | TogglePrivacyMode | LockVault | ShowVaultSwitcher | NextVault | PreviousVault => {
+        | TogglePrivacyMode | LockVault | ShowVaultSwitcher | ToggleTabRail | NextVault | PreviousVault => {
             PaletteCategory::Session
         }
     }

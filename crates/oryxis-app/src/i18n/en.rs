@@ -2814,6 +2814,7 @@ pub(super) fn lookup(key: &str) -> &'static str {
         "vault_hotkey_taken_by_vault" => "That is the shortcut of the vault \"{name}\".",
         "hotkey_layout_vault_kept" => "{action}: {chord} stays with a vault",
         "hotkey_show_vault_switcher" => "Open vault switcher",
+        "hotkey_toggle_tab_rail" => "Collapse / expand tab sidebar",
         "hotkey_next_vault" => "Switch to next vault",
         "hotkey_previous_vault" => "Switch to previous vault",
         "vault_start_picker" => "Ask which vault to open at start",

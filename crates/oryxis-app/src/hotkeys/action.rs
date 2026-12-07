@@ -210,6 +210,10 @@ pub enum HotkeyAction {
     /// Open the vault switcher's menu under the door this window draws
     /// (the Home tab's chevron, the toolbar chip, the rail badge).
     ShowVaultSwitcher,
+    /// Collapse the tab side strip to its icon rail, or expand it back
+    /// (the strip footer's toggle, `ToggleSidebarCollapsed`). Global:
+    /// it is a window layout switch, not a terminal action.
+    ToggleTabRail,
     /// Move the window to the next vault of the registry (wrapping), the
     /// unavailable ones passed over.
     NextVault,
@@ -294,6 +298,7 @@ impl HotkeyAction {
             ReopenClosedTab,
             LockVault,
             ShowVaultSwitcher,
+            ToggleTabRail,
             NextVault,
             PreviousVault,
         ]
@@ -367,6 +372,7 @@ impl HotkeyAction {
             TerminalContextMenu => "terminal_context_menu",
             LockVault => "lock_vault",
             ShowVaultSwitcher => "show_vault_switcher",
+            ToggleTabRail => "toggle_tab_rail",
             NextVault => "next_vault",
             PreviousVault => "previous_vault",
             ConnectInNewWindow => "connect_in_new_window",
@@ -458,6 +464,7 @@ impl HotkeyAction {
             TerminalContextMenu => "hotkey_terminal_context_menu",
             LockVault => "lock_vault",
             ShowVaultSwitcher => "hotkey_show_vault_switcher",
+            ToggleTabRail => "hotkey_toggle_tab_rail",
             NextVault => "hotkey_next_vault",
             PreviousVault => "hotkey_previous_vault",
             // The card menu's own row label.

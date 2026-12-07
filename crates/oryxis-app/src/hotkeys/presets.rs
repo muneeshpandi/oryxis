@@ -287,8 +287,13 @@ mod tests {
                 // Alt+arrows becomes pane focus, and tab cycling is the
                 // Ctrl+Tab Oryxis answers outside the table.
                 ShortcutPreset::WindowsTerminal => &[CycleTabs, ToggleTabFiles],
-                ShortcutPreset::ITerm2 => &[NewHost, NewKey, DuplicateTab],
-                ShortcutPreset::Tabby if cfg!(target_os = "macos") => &[DuplicateTab, NewHost],
+                // Cmd+T / Cmd+W are iTerm2's own new tab / close tab, so
+                // the preset takes them from the tab rail toggle and the
+                // vault switcher.
+                ShortcutPreset::ITerm2 => &[NewHost, NewKey, DuplicateTab, ToggleTabRail, ShowVaultSwitcher],
+                ShortcutPreset::Tabby if cfg!(target_os = "macos") => {
+                    &[DuplicateTab, NewHost, ToggleTabRail, ShowVaultSwitcher]
+                }
                 ShortcutPreset::Tabby => {
                     &[DuplicateTab, ReconnectTab, OpenSftp, OpenSftpConsole, ToggleTabFiles]
                 }

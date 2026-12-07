@@ -1030,6 +1030,7 @@ impl Oryxis {
             // menu's row.
             LockVault => Task::done(Message::Vault(VaultMessage::LockVaultConfirm)),
             ShowVaultSwitcher => self.open_vault_switcher_from_keyboard(),
+            ToggleTabRail => Task::done(Message::Tabs(TabsMessage::ToggleSidebarCollapsed)),
             NextVault => self.switch_to_adjacent_vault(1),
             PreviousVault => self.switch_to_adjacent_vault(-1),
             // The card the ring has focused wins, the way its Enter
