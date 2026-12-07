@@ -67,7 +67,7 @@ const VAULT_KEYS: &[&str] = &[
     "terminal_link_tunnel", "terminal_notification", "terminal_opacity", "terminal_option_word_arrows",
     "terminal_password_autofill", "terminal_right_click", "terminal_sidebar_side",
     "terminal_text_thickness", "terminal_theme", "terminal_theme_override",
-    "tmux_manager_enabled", "ui_defaults_v2_applied", "word_delimiters",
+    "tmux_manager_enabled", "ui_defaults_v2_applied", "word_delimiters", "zmodem_ask_download_dir",
 ];
 
 /// Every settings key (or `format!` prefix) named in the non-test source

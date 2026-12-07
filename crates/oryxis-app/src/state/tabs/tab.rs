@@ -1685,6 +1685,7 @@ mod terminal_tab_tests {
             batch: None,
             transferred: 0,
             total: None,
+            files_landed: 0,
             late: Vec::new(),
         });
         let targets = tab.broadcast_target_ids();
