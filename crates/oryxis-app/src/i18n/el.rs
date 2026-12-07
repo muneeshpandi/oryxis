@@ -2168,6 +2168,7 @@ pub(super) fn lookup(key: &str) -> Option<&'static str> {
         "replace_if_different" => "Αντικατάσταση αν διαφέρει",
         "replace" => "Αντικατάσταση",
         "transfer_waiting" => "Αναμονή για την απάντησή σας",
+        "transfer_more_waiting" => "+{n} σε αναμονή",
         "transfer_uploading" => "Αποστολή",
         "transfer_downloading" => "Λήψη",
         "transfer_duplicating" => "Δημιουργία αντιγράφου",
