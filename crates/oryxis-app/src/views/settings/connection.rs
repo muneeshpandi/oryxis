@@ -350,6 +350,7 @@ impl Oryxis {
                 crate::keynav::RowAction::input(iced::widget::Id::new("set-connection-session-timeout")),
                 10.0,
                 text_input("30", &self.vaults.cur().prefs.ssh_session_timeout)
+            .size(13)
                     .id(iced::widget::Id::new("set-connection-session-timeout"))
                     .on_input(|v| Message::Settings(SettingsMessage::SettingSshSessionTimeoutChanged(v)))
                     .padding(10)

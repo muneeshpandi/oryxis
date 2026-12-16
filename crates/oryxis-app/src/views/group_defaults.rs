@@ -45,6 +45,7 @@ impl Oryxis {
                 crate::keynav::RowAction::input(iced::widget::Id::new("group-default-username")),
                 crate::widgets::INPUT_RADIUS,
                 text_input(t("group_default_inherit"), &self.vaults.cur().group_edit.username)
+            .size(13)
                     .id(iced::widget::Id::new("group-default-username"))
                     .on_input(|v| Message::Tabs(TabsMessage::GroupEditDefaultUsername(v)))
                     .padding(10)
@@ -102,6 +103,7 @@ impl Oryxis {
                 crate::keynav::RowAction::input(iced::widget::Id::new("group-default-port")),
                 crate::widgets::INPUT_RADIUS,
                 text_input(t("group_default_inherit"), &self.vaults.cur().group_edit.port)
+            .size(13)
                     .id(iced::widget::Id::new("group-default-port"))
                     .on_input(|v| Message::Tabs(TabsMessage::GroupEditDefaultPort(v)))
                     .padding(10)
@@ -243,6 +245,7 @@ impl Oryxis {
                     // the two inputs stay mouse-only and the remove
                     // button is the keyboard row.
                     text_input("LC_EXAMPLE", &var.key)
+            .size(13)
                         .on_input(move |v| Message::Tabs(TabsMessage::GroupEditEnvKey(idx, v)))
                         .padding(8)
                         .width(Length::FillPortion(2))
@@ -251,6 +254,7 @@ impl Oryxis {
                         .boxed(),
                     Space::new().width(6).boxed(),
                     text_input(t("env_value_placeholder"), &var.value)
+            .size(13)
                         .on_input(move |v| Message::Tabs(TabsMessage::GroupEditEnvValue(idx, v)))
                         .padding(8)
                         .width(Length::FillPortion(3))

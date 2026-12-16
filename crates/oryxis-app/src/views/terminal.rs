@@ -1397,6 +1397,7 @@ impl Oryxis {
         let input_w = (budget - buttons_w - if show_counter { COUNTER_W } else { 0.0 })
             .clamp(60.0, 200.0);
         let input = text_input(t("terminal_search_placeholder"), &pane.search_query)
+            .size(12)
             .id(iced::widget::Id::new("terminal-buffer-search"))
             .on_input(|v| Message::Terminal(TerminalMessage::TerminalSearchInput(v)))
             .width(Length::Fixed(input_w))

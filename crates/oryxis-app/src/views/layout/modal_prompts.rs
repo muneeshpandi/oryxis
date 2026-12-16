@@ -26,6 +26,7 @@ impl Oryxis {
                         crate::widgets::INPUT_RADIUS,
                         false,
                         text_input("", value)
+            .size(13)
                             .id(input_id)
                             .on_input(move |v| Message::Snippet(SnippetMessage::SnippetVarChanged(i, v)))
                             .on_submit(Message::Snippet(SnippetMessage::ConfirmSnippetVars))
@@ -355,6 +356,7 @@ impl Oryxis {
                     .align_x(dir_align_x()),
                 Space::new().height(12),
                 text_input(crate::i18n::t("tab_name"), input)
+            .size(13)
                     .id(iced::widget::Id::new(TAB_RENAME_INPUT_ID))
                     .on_input(|v| Message::Tabs(TabsMessage::TabRenameInput(v)))
                     .on_submit(Message::Tabs(TabsMessage::ConfirmTabRename))
@@ -398,6 +400,7 @@ impl Oryxis {
                     .align_x(dir_align_x()),
                 Space::new().height(12),
                 text_input(crate::i18n::t("folder_name"), input)
+            .size(13)
                     .on_input(|v| Message::Tabs(TabsMessage::FolderRenameInput(v)))
                     .on_submit(Message::Tabs(TabsMessage::ConfirmRenameFolder))
                     .padding(10)

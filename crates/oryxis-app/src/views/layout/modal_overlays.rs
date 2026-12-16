@@ -44,6 +44,7 @@ impl Oryxis {
             crate::i18n::t("cloud_discover_import_into_placeholder"),
             &self.vaults.cur().cloud_discover.default_group_name,
         )
+            .size(13)
         .on_input(|v| Message::Cloud(CloudMessage::CloudDiscoverDefaultGroupNameChanged(v)))
         .id(iced::widget::Id::new("cloud-import-group-input"))
         .padding(8)

@@ -431,6 +431,7 @@ impl Oryxis {
             "30",
             &self.vaults.cur().prefs.cloud_auto_refresh_interval_minutes,
         )
+            .size(13)
         .id(iced::widget::Id::new("set-cloud-refresh-interval"))
         .on_input(|v| Message::Settings(SettingsMessage::SettingCloudAutoRefreshIntervalChanged(v)))
         .padding(8)
@@ -441,6 +442,7 @@ impl Oryxis {
             "7",
             &self.vaults.cur().prefs.cloud_orphan_archive_days,
         )
+            .size(13)
         .id(iced::widget::Id::new("set-cloud-orphan-days"))
         .on_input(|v| Message::Settings(SettingsMessage::SettingCloudOrphanArchiveDaysChanged(v)))
         .padding(8)

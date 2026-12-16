@@ -183,6 +183,7 @@ impl Oryxis {
             t("group_placeholder"),
             &self.vaults.cur().cloud_dynamic_form.parent_label,
         )
+            .size(13)
         .on_input(|v| Message::Cloud(CloudMessage::DynamicGroupFormParentChanged(v)))
         .padding(10)
         .width(Length::Fill)
@@ -244,6 +245,7 @@ impl Oryxis {
                 preview_box,
                 Space::new().width(10).boxed(),
                 text_input("group label", &self.vaults.cur().cloud_dynamic_form.label)
+            .size(13)
                     .on_input(|v| Message::Cloud(CloudMessage::DynamicGroupFormLabelChanged(v)))
                     .padding(10)
                     .style(crate::widgets::rounded_input_style)
@@ -298,6 +300,7 @@ impl Oryxis {
                     .color(OryxisColors::t().text_secondary),
                 Space::new().height(4),
                 text_input(t("cloud_k8s_context_ph"), &self.vaults.cur().cloud_dynamic_form.k8s_context)
+            .size(13)
                     .on_input(|v| Message::Cloud(CloudMessage::DynamicGroupFormK8sContextChanged(v)))
                     .padding(10)
                     .style(crate::widgets::rounded_input_style)
@@ -308,6 +311,7 @@ impl Oryxis {
                     .color(OryxisColors::t().text_secondary),
                 Space::new().height(4),
                 text_input("default", &self.vaults.cur().cloud_dynamic_form.namespace)
+            .size(13)
                     .on_input(|v| Message::Cloud(CloudMessage::DynamicGroupFormNamespaceChanged(v)))
                     .padding(10)
                     .style(crate::widgets::rounded_input_style)
@@ -320,6 +324,7 @@ impl Oryxis {
                 selector_pick,
                 Space::new().height(8),
                 text_input(value_ph, &self.vaults.cur().cloud_dynamic_form.k8s_selector_value)
+            .size(13)
                     .on_input(|v| Message::Cloud(CloudMessage::DynamicGroupFormK8sSelectorValueChanged(v)))
                     .padding(10)
                     .style(crate::widgets::rounded_input_style)
@@ -339,6 +344,7 @@ impl Oryxis {
                     .color(OryxisColors::t().text_secondary),
                 Space::new().height(4),
                 text_input("my-cluster", &self.vaults.cur().cloud_dynamic_form.cluster)
+            .size(13)
                     .on_input(|v| Message::Cloud(CloudMessage::DynamicGroupFormClusterChanged(v)))
                     .padding(10)
                     .style(crate::widgets::rounded_input_style)
@@ -349,6 +355,7 @@ impl Oryxis {
                     .color(OryxisColors::t().text_secondary),
                 Space::new().height(4),
                 text_input("my-service", &self.vaults.cur().cloud_dynamic_form.service)
+            .size(13)
                     .on_input(|v| Message::Cloud(CloudMessage::DynamicGroupFormServiceChanged(v)))
                     .padding(10)
                     .style(crate::widgets::rounded_input_style)
@@ -359,6 +366,7 @@ impl Oryxis {
                     .color(OryxisColors::t().text_secondary),
                 Space::new().height(4),
                 text_input(t("cloud_dynamic_form_container_ph"), &self.vaults.cur().cloud_dynamic_form.container)
+            .size(13)
                     .on_input(|v| Message::Cloud(CloudMessage::DynamicGroupFormContainerChanged(v)))
                     .padding(10)
                     .style(crate::widgets::rounded_input_style)
@@ -391,6 +399,7 @@ impl Oryxis {
                 .color(OryxisColors::t().text_secondary),
             Space::new().height(4),
             text_input("ec2-user", &self.vaults.cur().cloud_dynamic_form.username)
+            .size(13)
                 .on_input(|v| Message::Cloud(CloudMessage::DynamicGroupFormUsernameChanged(v)))
                 .padding(10)
                 .style(crate::widgets::rounded_input_style)
@@ -401,6 +410,7 @@ impl Oryxis {
                 .color(OryxisColors::t().text_secondary),
             Space::new().height(4),
             text_input("exec bash", &self.vaults.cur().cloud_dynamic_form.initial_command)
+            .size(13)
                 .on_input(|v| Message::Cloud(CloudMessage::DynamicGroupFormInitialCommandChanged(v)))
                 .padding(10)
                 .style(crate::widgets::rounded_input_style)

@@ -13,7 +13,7 @@ use crate::i18n::t;
 use crate::keynav::RowAction;
 use crate::state::{CopySettingsChoice, HostTransfer, HostTransferMode};
 use crate::theme::OryxisColors;
-use crate::widgets::{dir_align_x, dir_row, styled_button, styled_button_opt};
+use crate::widgets::{dir_align_x, dir_row, styled_button_opt};
 
 impl Oryxis {
     pub(crate) fn build_host_transfer<'a>(&'a self, form: &'a HostTransfer) -> Element<'a, Message> {
@@ -75,6 +75,11 @@ impl Oryxis {
                             Some(id) => Message::MultiVault(MultiVaultMessage::HostTransferTargetPicked(id)),
                             None => Message::NoOp,
                         })
+                        // Same 13px, padding and surface as the New vault
+                        // dialog's picker; iced's default reads ~16px.
+                        .text_size(13)
+                        .padding(10)
+                        .style(crate::widgets::rounded_pick_list_style)
                         .width(Length::Fill)
                         .boxed(),
                 ));
@@ -129,7 +134,7 @@ impl Oryxis {
                     styled_button_opt(confirm_label, armed.then_some(submit), c.accent),
                 ),
                 Space::new().width(8).boxed(),
-                self.modal_nav_slot(RowAction::activate(cancel.clone()), 6.0, false, styled_button(t("cancel"), cancel, c.text_muted)),
+                self.modal_nav_slot(RowAction::activate(cancel.clone()), 6.0, false, crate::widgets::cancel_button(cancel)),
             ])
             .boxed(),
         );

@@ -153,6 +153,7 @@ impl Oryxis {
     fn target_row(&self, running: bool) -> Element<'_, Message> {
         let tool = self.net_tools.tool;
         let target = text_input(t(tool.target_placeholder_key()), &self.net_tools.target)
+            .size(13)
             .id(iced::widget::Id::new(TARGET_INPUT_ID))
             .on_input(|v| Message::NetTools(NetToolsMessage::Target(v)))
             // Enter runs, which is the whole gesture for a tool like
@@ -173,6 +174,7 @@ impl Oryxis {
 
         if tool.needs_ports() {
             let ports = text_input(t("net_ports_ph"), &self.net_tools.ports)
+            .size(13)
                 .id(iced::widget::Id::new("net-tools-ports"))
                 .on_input(|v| Message::NetTools(NetToolsMessage::Ports(v)))
                 .on_submit(Message::NetTools(NetToolsMessage::Run))

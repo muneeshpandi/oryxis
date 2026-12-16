@@ -1255,6 +1255,7 @@ impl Oryxis {
                 .width(Length::Fill),
                 Space::new().height(8),
                 text_input(t("search_hosts"), &self.cur_sftp().picker_search)
+            .size(13)
                     .on_input(|v| Message::Sftp(SftpMessage::SftpPickerSearch(v)))
                     .padding(10)
                     .style(crate::widgets::rounded_input_style).align_x(dir_align_x()),

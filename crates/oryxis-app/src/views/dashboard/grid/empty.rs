@@ -61,6 +61,7 @@ impl Oryxis {
                 crate::keynav::RowAction::input(iced::widget::Id::new(QUICK_HOST_INPUT_ID)),
                 8.0,
                 text_input(t("type_ip_or_hostname"), &self.cur_nav().quick_host_input)
+            .size(13)
                     .id(QUICK_HOST_INPUT_ID)
                     .on_input(|v| Message::Navigation(NavigationMessage::QuickHostInput(v)))
                     // No submit binding while a side panel is open: the

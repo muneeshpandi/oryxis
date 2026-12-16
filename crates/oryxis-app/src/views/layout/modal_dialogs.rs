@@ -639,6 +639,7 @@ impl Oryxis {
                 crate::i18n::t("password"),
                 &self.vaults.cur().import_hub_password,
             )
+            .size(13)
             .id(iced::widget::Id::new("import-hub-password"))
             .secure(true)
             .on_input(|v| {
