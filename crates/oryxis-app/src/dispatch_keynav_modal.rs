@@ -175,6 +175,10 @@ impl Oryxis {
                     // The "New vault" form: its name field, the settings
                     // picker, Create (the default row) and Cancel.
                     | Modal::VaultDialog
+                    // "Move / Copy to vault": the target picker, the
+                    // password field when asked, Move / Copy (the default
+                    // row) and Cancel.
+                    | Modal::HostTransfer
                     // The host editor's terminal theme picker: its filter,
                     // tone chips, cards and Close are recorded in display
                     // order, Enter picks the ringed card, and the filter
@@ -243,6 +247,8 @@ impl Oryxis {
                     | Modal::ThemePicker
                     // The vault's name field.
                     | Modal::VaultDialog
+                    // The target's password field.
+                    | Modal::HostTransfer
             )
         )
     }
